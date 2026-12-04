@@ -18,10 +18,8 @@ The project ended on 31 December 2026.
 This organization keeps the code and documentation of the project accessible.
 It does not promise development, maintenance or support.
 
-Some repositories may be read-only on GitHub.
+Some repositories are read-only on GitHub. Others stay writable.
 Read-only status is not verified long-term preservation.
-Some repositories may stay writable.
-Do not assume that all repositories are archived.
 
 ## Contact
 

@@ -1,14 +1,30 @@
-## Hi there 👋
+# Stadt.Geschichte.Basel
 
-[We are writing Basel history.](https://www.stadtgeschichtebasel.ch/)
+Stadt.Geschichte.Basel was a research project on the history of the city of Basel.
+It produced historical research and digital outputs.
+The digital outputs include a web portal, documentation, a research data platform and open source software.
 
-<!--
+The project ended on 31 December 2026.
 
-**Here are some ideas to get you started:**
+## Resources
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- [Portal](https://stadtgeschichtebasel.ch/)
+- [Documentation](https://dokumentation.stadtgeschichtebasel.ch/)
+- [Research data platform](https://forschung.stadtgeschichtebasel.ch/)
+- [Zenodo community](https://zenodo.org/communities/stadt-geschichte-basel/)
+
+## Code and documentation
+
+This organization keeps the code and documentation of the project accessible.
+It does not promise development, maintenance or support.
+
+Some repositories may be read-only on GitHub.
+Read-only status is not verified long-term preservation.
+Some repositories may stay writable.
+Do not assume that all repositories are archived.
+
+## Contact
+
+Write to [info@stadtgeschichtebasel.ch](mailto:info@stadtgeschichtebasel.ch).
+This address is a contact point.
+It is not a support channel.

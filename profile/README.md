@@ -15,11 +15,8 @@ The project ended on 31 December 2026.
 
 ## Code and documentation
 
-This organization keeps the code and documentation of the project accessible.
-It does not promise development, maintenance or support.
-
-Some repositories are read-only on GitHub. Others stay writable.
-Read-only status is not verified long-term preservation.
+The project code and documentation are archived here for reference.
+We do not provide development, maintenance or support.
 
 ## Contact
 

@@ -5,9 +5,9 @@ It applies to repositories that have no accessibility page of their own.
 
 ## Status
 
-The project closed on 31 December 2026.
+Project closure date: 31 December 2026.
 The repositories are archived and read-only.
-We do not plan maintenance, fixes or support.
+After the closure date we do not plan maintenance, fixes or support.
 The published release of each repository is the authoritative software version.
 
 ## Target
@@ -28,16 +28,18 @@ These statements list the checks, known barriers and alternatives for each websi
 | Type | Examples | Accessibility |
 | --- | --- | --- |
 | Websites | Portal, documentation, research data platform | See the statements above. |
-| Reusable themes | `sgb-theme`, `sgb-minimal-html` | The rendered output depends on the content and on the Quarto version. We did not audit the themes as a whole. |
+| Reusable theme | `sgb-theme` | The rendered output depends on the content and on the Quarto version. We did not audit the theme as a whole. |
+| Generated HTML editions of books | `sgb-minimal-html` | The editions are plain HTML alternatives to the PDFs. We did not audit them. |
 | Interactive tools | `frag-mich-was` | Browser tests cover keyboard use, accessible names, focus and reflow. They are not a full WCAG audit. |
 | Command-line tools | `pdf-metadata-enhancer`, `sgb-data-validator`, `omeka2dsp` | They have no graphical interface. `pdf-metadata-enhancer` writes metadata only. Metadata alone does not make a PDF accessible. |
 | Historical datasets | Research data on DaSCH and Zenodo | Data files are not web pages. Accessibility depends on the format. |
 
 ## Checks and limits
 
-- Automated checks (axe-core) ran on a sample of public pages in December 2026. Automated checks find only part of all barriers.
-- We tested keyboard use, zoom and a screen reader on a limited sample.
-- We did not test all pages, all PDFs or all browsers.
+- An automated check (axe-core) ran on nine public pages of the three websites on 15 December 2026. We also checked page width at 320 CSS pixels.
+- Automated checks find only part of all barriers. The results are no proof of conformance.
+- `frag-mich-was` has its own browser tests for keyboard use, accessible names, focus and reflow.
+- We did not run a full manual audit. We did not test all pages, all PDFs or all browsers. Screen reader tests are not part of the verified checks.
 
 ## Known limitations
 

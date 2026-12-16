@@ -5,14 +5,14 @@ It applies to repositories that have no accessibility page of their own.
 
 ## Status
 
-Project closure date: 31 December 2026.
+The project closed on 31 December 2026.
 The repositories are archived and read-only.
-After the closure date we do not plan maintenance, fixes or support.
+After that date we do not plan maintenance, fixes or support.
 The published release of each repository is the authoritative software version.
 
 ## Target
 
-We assessed web interfaces against [WCAG 2.2 level AA](https://www.w3.org/TR/WCAG22/).
+[WCAG 2.2 level AA](https://www.w3.org/TR/WCAG22/) is the assessment target for web interfaces.
 We make no claim of full conformance for any repository.
 
 ## Public accessibility statements

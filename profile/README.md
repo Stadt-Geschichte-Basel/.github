@@ -1,10 +1,10 @@
 # Stadt.Geschichte.Basel
 
-Stadt.Geschichte.Basel was a research project on the history of the city of Basel.
+Stadt.Geschichte.Basel is a research project on the history of the city of Basel.
 It produced historical research and digital outputs.
 The digital outputs include a web portal, documentation, a research data platform and open source software.
 
-The project ended on 31 December 2026.
+The project closes on 31 December 2026.
 
 ## Resources
 
@@ -16,7 +16,9 @@ The project ended on 31 December 2026.
 ## Code and documentation
 
 The project code and documentation are archived here for reference.
-We do not provide development, maintenance or support.
+The repositories are read-only.
+After 31 December 2026 we do not provide development, maintenance or support.
+See the [accessibility statement](https://github.com/Stadt-Geschichte-Basel/.github/blob/main/ACCESSIBILITY.md).
 
 ## Contact
 
